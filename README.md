@@ -1,73 +1,94 @@
-# Welcome to your Lovable project
+## 📌 Project Overview
 
-## Project info
+This is a full-stack web application built from scratch using:
 
-**URL**: https://lovable.dev/projects/69f8aabf-31a8-4b6c-953b-33172b708b2f
+- ⚡️ Vite
+- 🧠 TypeScript
+- ⚛️ React
+- 🎨 Tailwind CSS
+- 🧩 shadcn/ui
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+## 🛠️ Getting Started
 
-**Use Lovable**
+Follow the instructions below to run the project locally.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/69f8aabf-31a8-4b6c-953b-33172b708b2f) and start prompting.
+---
 
-Changes made via Lovable will be committed automatically to this repo.
+## ✅ Prerequisites
 
-**Use your preferred IDE**
+Before you begin, make sure you have the following installed:
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- [Node.js](https://nodejs.org/) (v18 or higher)
+- [npm](https://www.npmjs.com/)
+- A code editor like [VS Code](https://code.visualstudio.com/)
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## 📥 Installation
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+```bash
+# 1. Clone the repository
+git clone <YOUR_GIT_REPO_URL>
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+# 2. Navigate to the project folder
+cd <YOUR_PROJECT_FOLDER>
 
-# Step 3: Install the necessary dependencies.
-npm i
+# 3. Install all dependencies
+npm install
+```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+---
+
+## 🚀 Start the Development Server
+
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The app will now be running at:  
+👉 [http://localhost:5173](http://localhost:5173)
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+## 🧪 Build for Production
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+```bash
+npm run build
+```
 
-## What technologies are used for this project?
+To preview the build locally:
 
-This project is built with:
+```bash
+npm run preview
+```
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+---
 
-## How can I deploy this project?
+## 🧱 Tech Stack
 
-Simply open [Lovable](https://lovable.dev/projects/69f8aabf-31a8-4b6c-953b-33172b708b2f) and click on Share -> Publish.
+| Tool         | Purpose                     |
+|--------------|-----------------------------|
+| Vite         | Frontend build tool         |
+| React        | UI library                  |
+| TypeScript   | Type safety                 |
+| Tailwind CSS | Utility-first CSS framework |
+| shadcn/ui    | Pre-built accessible UI     |
 
-## Can I connect a custom domain to my Lovable project?
+---
 
-Yes it is!
+## 🌐 Deployment
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+You can deploy this project using:
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+- [Vercel](https://vercel.com/)
+- [Netlify](https://netlify.com/)
+- [Render](https://render.com/)
+- [GitHub Pages](https://pages.github.com/) (static sites)
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
